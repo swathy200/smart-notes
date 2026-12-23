@@ -1,0 +1,17 @@
+.app { max-width: 760px; margin: 0 auto; padding: 24px; }
+.header { background: #3b5bdb; color: white; padding: 20px; border-radius: 12px; }
+.header h1 { margin: 0 0 8px; }
+.quote { margin: 0; font-style: italic; }
+.note-form { display: grid; gap: 6px; background: white; padding: 16px; border-radius: 12px; margin: 16px 0; }
+.note-form input, .note-form select, .note-form textarea { padding: 8px; font: inherit; }
+.error { color: #c92a2a; margin: 0; }
+.filter { margin-bottom: 12px; }
+.note-list { display: grid; gap: 12px; }
+.note-card { background: white; padding: 16px; border-radius: 12px; }
+.note-card h2 { margin: 8px 0; font-size: 1.2rem; }
+.badge { background: #e7f1fb; color: #1c4e80; padding: 2px 8px; border-radius: 999px; font-size: 0.8rem; }
+.ai-buttons { display: flex; gap: 8px; margin-top: 8px; }
+.ai-answer { background: #f3f0ff; padding: 12px; border-radius: 8px; white-space: pre-wrap; }
+button { padding: 8px 14px; border: none; border-radius: 8px; background: #3b5bdb; color: white; cursor: pointer; font: inherit; }
+button:disabled { opacity: 0.6; cursor: wait; }
+.empty { color: #555; }
